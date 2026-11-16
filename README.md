@@ -2,8 +2,8 @@
 
 <div align="right">
 
-[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/estate#license)
-[![estate](https://img.shields.io/badge/estate-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/estate)
+[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/Pens#license)
+[![Pens](https://img.shields.io/badge/Pens-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/Pens)
 
 </div>
 
@@ -41,7 +41,7 @@ fast_race.py --ceiling 2.0              # TTFT fail-fast ceiling (s)
 echo "prompt" | fast_race.py            # stdin mode
 ```
 
-Race log: `/home/toxic/pens/estate/var/data/fast-race.log` (JSONL, one entry per
+Race log: `/home/toxic/pens/Pens/var/data/fast-race.log` (JSONL, one entry per
 race: mode, attempts with ttft_ms/gen_tps per lane, winner).
 
 ## Measured (2026-09-20, RTX 3090, beellama v0.4.6)
@@ -75,7 +75,7 @@ without a lane announcement.
 
 ## License & security
 
-MIT — see [LICENSE](https://github.com/toxicwind/estate#license).
+MIT — see [LICENSE](https://github.com/toxicwind/Pens#license).
 
 Local-only inference racing; sends prompts to localhost lanes only.
 The race log may contain prompt text — keep `data/` out of shared repos.
